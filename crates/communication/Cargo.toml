@@ -1,0 +1,12 @@
+[package]
+name = "communication"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90.0"
+
+
+[dependencies]
+async-trait = { version = "0.1", default-features = false }
+dashmap = { version = "6.1", default-features = false, features = ["serde"] }
+tracing = { version = "0.1" }
+tokio = { version = "1.48", features = ["sync", "time", "rt"] }
